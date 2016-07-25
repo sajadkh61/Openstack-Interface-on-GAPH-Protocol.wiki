@@ -4,5 +4,6 @@ Welcome to the Openstack-Interface-on-GAPH-Protocol wiki!
 
 [2. Grid ASCII Helper Protocol (GAHP)](https://github.com/sajadkh61/Openstack-Interface-on-GAPH-Protocol/wiki/2.-Grid-ASCII-Helper-Protocol-(GAHP)) 
 
-3. HTCondor
-4. IMPLEMENTATION
+[3. HTCondor](https://github.com/sajadkh61/Openstack-Interface-on-GAPH-Protocol/wiki/3.-HTCondor)
+
+[4. IMPLEMENTATION](https://github.com/sajadkh61/Openstack-Interface-on-GAPH-Protocol/wiki/4.-IMPLEMENTATION)

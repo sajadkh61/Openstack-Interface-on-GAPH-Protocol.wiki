@@ -15,4 +15,8 @@ The following is the Return Line for all Openstack GAHP commands unless otherwis
 
 `<result> <CRLF>`
 
-        `* result = the character "S" (no quotes) for the successful submission of the request (meaning the request is now pending), or an "E" (no quotes) for an error parsing the request or its arguments (e.g. an unrecognized or unsupported command, or missing or malformed arguments)`
+        `* result = the character "S" (no quotes) for the successful submission of the request (meaning the request is now pending),
+
+ or an "E" (no quotes) for an error parsing the request or
+
+ its arguments (e.g. an unrecognized or unsupported command, or missing or malformed arguments)`

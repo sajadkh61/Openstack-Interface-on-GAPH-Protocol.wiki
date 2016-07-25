@@ -3,28 +3,10 @@ Welcome to the Openstack-Interface-on-GAPH-Protocol wiki!
 # Abstract
 Cloud computing is becoming a mainstream business tool and its attractiveness is increasing day-by-day however; it has its own challenges which we can overcome to some extent using the grid computing capabilities. We seek to benefit from both cloud computing and grid computing capabilities. OpenStack is a well known cloud computing software platform and HTCondor is a specialized workload management system for compute-intensive jobs and can be used to build Grid-style computing environments that cross administrative boundaries. In this project, our goal is to implement a simple and robust interface to manage OpenStack cluster on GAHP protocol along with HTCondor.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-I. INTRODUCTION
+# I. INTRODUCTION
 The object of the Grid ASCII Helper Protocol (GAHP) is to allow the use of the client library or package of a grid or cloud service via a simple ASCII-based protocol. A process which implements GAHP is referred to as a GAHP server. GAHP is designed to handle both synchronous (blocking) and asynchronous (non-blocking) calls. The first GAHP specification focused on the GRAM and GASS grid services of the Globus Toolkit. This GAHP specification focuses on the OpenStack Nova cloud service. 
 OpenStack nova client is an open-source Python client that lets you run simple commands to make API v2 calls.This open-source Python client run on Linux or Mac OS X systems and is easy to learn and use. Each nova client command runs cURL commands that embed API v2 requests. We can run the nova client from a desktop machine or remote system, such as a Cloud Server. We need to specify a debug parameter on any nova to show the underlying API v2 request for the command and underlying structures. This project uses the nova client of OpenStack and its cURl commands to implement the GAHP requests on OpenStack cloud. For this project, using the nova we can create a server, delete a server, and list the servers and list_detail of the servers in OpenStack cloud. We used C programming language and cURL libraries to implement Nova and cURL commands in the interface and developed the GAHP server on OpenStack.
-II. BACKGROUND
+## # II. BACKGROUND
 HTCondor is a specialized workload management system for compute-intensive jobs that runs on GAHP protocol. Like other full-featured batch systems, HTCondor provides a job queuing mechanism, scheduling policy, priority scheme, resource monitoring, and resource management. Users submit their serial or parallel jobs to HTCondor, HTCondor places them into a queue, chooses when and where to run the jobs based upon a policy, carefully monitors their progress, and ultimately informs the user upon completion.
 While providing functionality similar to that of a more traditional batch queueing system, HTCondor's novel architecture allows it to succeed in areas where traditional scheduling systems fail. HTCondor can be used to manage a cluster of dedicated compute nodes (such as a "Beowulf" cluster). In addition, unique mechanisms enable HTCondor to effectively harness wasted CPU power from otherwise idle desktop workstations. For instance, HTCondor can be configured to only use desktop machines where the keyboard and mouse are idle. Should HTCondor detect that a machine is no longer available (such as a key press detected), in many circumstances HTCondor is able to transparently produce a checkpoint and migrate a job to a different machine which would otherwise be idle. HTCondor does not require a shared file system across machines - if no shared file system is available, HTCondor can transfer the job's data files on behalf of the user, or HTCondor may be able to transparently redirect all the job's I/O requests back to the submit machine. As a result, HTCondor can be used to seamlessly combine all of an organization's computational power into one resource.
 III. MOTIVATION

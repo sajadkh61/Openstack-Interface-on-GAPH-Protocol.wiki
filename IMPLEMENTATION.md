@@ -6,3 +6,8 @@ The following commands were implemented by our Openstack GAHP server:
 * NOVA_SERVER_DELETE
 * NOVA_SERVER_LIST
 * NOVA_SERVER_LIST_DETAILS
+
+These commands are specific to the Openstack GAHP. Most commands require a request to the Keystone service to authenticate, receive a token, and obtain the services catalog, followed by a request to the NovaCli or other service to perform the given command. A failure encountered during either request should be reported in the Result Line of the command. The request to the Keystone service can be performed once and the results are cached in memory if successful however, the failures may be cached for a short period of time. The same authentication token can be used for multiple requests to the NovaCli service.
+
+The following is the Return Line for all Openstack GAHP commands unless otherwise specified:
+
